@@ -1,0 +1,23 @@
+package com.example.newstart
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.ui.graphics.Color
+import com.example.newstart.ui.theme.NewStartTheme
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+//        enableEdgeToEdge()
+        setContent {
+            NewStartTheme {
+
+                //Counter()
+                Counter2()
+
+            }
+        }
+    }
+}
